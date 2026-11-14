@@ -1,0 +1,11 @@
+
+
+public class SortArray {
+    public static void main(String[] args) {
+        int[] numbers = {42, 12, 89, 5, 23};
+
+        Arrays.sort(numbers);
+
+        System.out.println("Sorted Array: " + Arrays.toString(numbers));
+    }
+}
