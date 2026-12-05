@@ -1,0 +1,11 @@
+public class ForEachExample {
+    public static void main(String[] args) {
+        // Create an array of strings
+        String[] fruits = {"Apple", "Banana", "Mango", "Orange"};
+
+        // Use a for-each loop to iterate through each element
+        for (String fruit : fruits) {
+            System.out.println("Fruit: " + fruit);
+        }
+    }
+}
