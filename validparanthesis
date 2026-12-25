@@ -1,0 +1,32 @@
+import java.util.Stack;
+
+public class ValidParentheses {
+
+    // Checks if the input string has properly closed and nested brackets
+    public static boolean isValid(String s) {
+        Stack<Character> stack = new Stack<>();
+
+        for (char c : s.toCharArray()) {
+            // Push the expected closing bracket onto the stack
+            if (c == '(') {
+                stack.push(')');
+            } else if (c == '{') {
+                stack.push('}');
+            } else if (c == '[') {
+                stack.push(']');
+            } 
+            // If it's a closing bracket, it must match the top of the stack
+            else if (stack.isEmpty() || stack.pop() != c) {
+                return false;
+            }
+        }
+
+        // Valid only if all opening brackets were matched and popped
+        return stack.isEmpty();
+    }
+
+    public static void main(String[] args) {
+        System.out.println(isValid("({[]})")); // Output: true
+        System.out.println(isValid("([)]"));   // Output: false
+    }
+}
